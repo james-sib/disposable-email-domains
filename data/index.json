@@ -1,8 +1,8 @@
 {
   "name": "disposable-email-domains",
   "description": "Open, daily-refreshed dataset of disposable / temporary email domains.",
-  "count": 198042,
-  "generated_at": "2027-01-01T14:52:47Z",
+  "count": 198045,
+  "generated_at": "2027-01-02T13:34:22Z",
   "formats": {
     "txt": "data/disposable_domains.txt",
     "json": "data/disposable_domains.json",
@@ -43,7 +43,7 @@
       "name": "7c/fakefilter",
       "url": "https://raw.githubusercontent.com/7c/fakefilter/main/txt/data.txt",
       "license": "MIT",
-      "domains": 4670
+      "domains": 4668
     }
   ],
   "maintained_by": "Verifly \u2014 https://verifly.email",
